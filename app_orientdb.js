@@ -36,7 +36,7 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.locals.pretty = true;
 
 app.set("views", "./views_orientdb");
-app.set("view engine", "jade");
+app.set("view engine", "pug");
 
 //내용저장 화면
 app.get("/topicNew", function(req, res) {
