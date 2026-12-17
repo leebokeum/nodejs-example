@@ -16,7 +16,7 @@ app.get('/image', function (req, res) {
 
 //jade 템플릿을 이용해 응답하기위한 셋팅
 app.locals.pretty = true;
-app.set('view engine', 'jade');
+app.set('view engine', 'pug');
 app.set('views', './views');
 
 //jade 템플릿을 이용해 응답하기
