@@ -2,7 +2,7 @@ var mysql      = require('mysql');
 var connection = mysql.createConnection({
     host     : 'leebokeum.cbpocbpweegy.ap-northeast-2.rds.amazonaws.com',
     user     : 'leebokeum',
-    password : 'dlqhrdma1',
+    password : process.env.MYSQL_PASSWORD,
     database : 'leebokeum'
   });
   
