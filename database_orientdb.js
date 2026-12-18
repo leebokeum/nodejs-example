@@ -4,7 +4,7 @@ var server = OrientDB({
    host:       'localhost',
    port:       2424,
    username:   'root',
-   password:   'dlqhrdma1'
+   password:   process.env.ORIENTDB_PASSWORD
 });
 
 var db = server.use('demodb')
